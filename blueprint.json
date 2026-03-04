@@ -1,0 +1,30 @@
+{
+  "name": "Feedback & NPS Survey",
+  "slug": "feedback-survey",
+  "description": "Create surveys, collect NPS scores, and track customer sentiment over time — powered by Commander Tables and Contacts",
+  "category": "tool",
+  "framework": "react",
+  "tags": ["react", "typescript", "survey", "nps", "feedback", "customer-satisfaction", "csat", "forms"],
+  "is_featured": true,
+  "difficulty": "beginner",
+  "estimated_time": "2-3 hours",
+  "commander_tools": ["Tables", "Contacts", "Metrics"],
+  "app_type": "ex",
+  "sections": [
+    { "id": "survey-builder", "name": "Survey Builder", "purpose": "Create surveys with NPS, ratings, text, and choice questions. Drag to reorder." },
+    { "id": "survey-page", "name": "Public Survey Page", "purpose": "Clean one-question-at-a-time survey — no login required for respondents" },
+    { "id": "nps-analysis", "name": "NPS & Analysis", "purpose": "NPS gauge chart, promoter/detractor breakdown, response detail" },
+    { "id": "trends", "name": "Trends & Export", "purpose": "NPS trend over time, response rates, survey comparison, CSV export" },
+    { "id": "distribution", "name": "Distribution & Dashboard", "purpose": "Share links, send via email, auto-close rules, active survey dashboard" }
+  ],
+  "design": {
+    "colorPalette": "Friendly — teal (#0D9488) primary, green for promoters, yellow for passives, red for detractors",
+    "typography": "Geist sans-serif, large NPS score display, readable survey questions",
+    "mood": "Approachable, insightful, data-driven"
+  },
+  "what_you_build": "A feedback and NPS survey tool with builder, public survey page, and analytics. Replaces Typeform and SurveyMonkey.",
+  "starter_prompt": "I want to build a feedback survey tool using the WaymakerOS Feedback Survey blueprint. Use host_blueprint_get with blueprint_id \"feedback-survey\" to get the full blueprint, then guide me through building it.",
+  "seo_title": "NPS Survey App Template — Build with AI | WaymakerOS",
+  "seo_description": "Build a custom NPS and feedback survey tool with analytics and trend tracking. Replaces Typeform — built on your data.",
+  "seo_keywords": ["NPS survey template", "feedback survey app builder", "customer satisfaction tool"]
+}
